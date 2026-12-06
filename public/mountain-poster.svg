@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="680" height="560">
+  <defs>
+    <pattern id="paper-lines" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 7.5h8" stroke="#fff2d0" opacity=".16"/>
+    </pattern>
+  </defs>
+  <path fill="#e9c799" d="M0 0h680v560H0z"/>
+  <circle cx="470" cy="154" r="91" fill="#b55135"/>
+  <path fill="#e9d8b3" d="M0 322 121 209l45 42 116-126 79 76 37-35 127 127 64-62 91 66v263H0z"/>
+  <path fill="#f8e6c6" d="m190 225 92-100 79 76-33-9-24 32-23-49-21 50-26-20zm164-18 44-41 82 82-49-21-30-42-20 31z"/>
+  <path fill="#9da78a" d="M0 353q108-93 203-78t155 19q110-17 182-25t140 36v255H0z"/>
+  <path fill="#5e7865" d="M0 309q97-18 210 37t221 44q86-11 249-95v265H0z"/>
+  <path fill="#345849" d="M0 372q115 88 250 43 73-24 150-42t280 44v143H0z"/>
+  <path fill="#254538" d="M0 485q80-59 210-22t243 9q138-42 227-15v103H0z"/>
+  <path fill="#e9c799" d="M364 380c-81 26-81 48-25 68 59 21 80 44-100 112h93c128-63 101-91 31-116-50-18-66-35 9-66z"/>
+  <path fill="url(#paper-lines)" d="M0 0h680v560H0z"/>
+  <path fill="none" stroke="#faedce" opacity=".75" d="M18 18h644v524H18z"/>
+</svg>
