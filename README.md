@@ -1,6 +1,15 @@
 # TOURISM_FSP
 This a repo for an hotel booking site we made together.
 
+The Netlify deployment publishes the tourism landing page from `public/`. Its
+source index at `/code.html` links to the archived Java and JSP files under
+`public/source/`. These files are served as plain text; the booking and admin
+features are offline on Netlify.
+
+The archived MySQL connection code reads `TOURISM_DB_URL`, `TOURISM_DB_USER`, and
+`TOURISM_DB_PASSWORD` from the environment when run in a Java environment. The
+static Netlify deployment does not use these variables.
+
 ---
 
 **Project Summary – Online Tourism & Hotel Booking System**
